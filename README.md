@@ -1,16 +1,16 @@
 <img src="assets/banner.svg" alt="Soham Boridkar: I build things, then I build them back better" width="100%">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-evening.svg">
+  <img src="assets/about-day.svg" alt="I build things, and then I figure out why they don't work, and I build them back better. I have an unrealistic belief that I can figure anything out. This isn't new. I've been doing it since I was a kid: pulling things apart, figuring out how they actually work, and building something out of the answer. Science expos, side projects nobody asked for but I couldn't not build. I figured out later that's just engineering. My background is unconventional: curious R&amp;D, school science expo wins, an IIT Bombay entrepreneurship runner-up and more. Old news, but that's where I learned to break a problem down completely before touching a solution. I'm the founder of Svayatta Intelligence Private Limited, and I try to make it worthy of all of that. People skip that part; I physically cannot. I'm hooked." width="100%">
+</picture>
+
 <a href="https://github.com/CruciaTos/crudoc-releases">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-evening.svg">
   <img src="assets/now-day.svg" alt="Now building: CruDoc, the clinic that runs itself. Launching December 2026." width="100%">
 </picture>
 </a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-evening.svg">
-  <img src="assets/about-day.svg" alt="I build things, and then I figure out why they don't work, and I build them back better. I have an unrealistic belief that I can figure anything out. This isn't new. I've been doing it since I was a kid: pulling things apart, figuring out how they actually work, and building something out of the answer. Science expos, side projects nobody asked for but I couldn't not build. I figured out later that's just engineering. My background is unconventional: curious R&amp;D, school science expo wins, an IIT Bombay entrepreneurship runner-up and more. Old news, but that's where I learned to break a problem down completely before touching a solution. I'm the founder of Svayatta Intelligence Private Limited, and I try to make it worthy of all of that. People skip that part; I physically cannot. I'm hooked." width="100%">
-</picture>
 
 <a href="https://svayatta.in">
 <picture>

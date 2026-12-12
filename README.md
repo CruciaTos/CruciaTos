@@ -8,7 +8,7 @@
 <a href="https://github.com/CruciaTos/crudoc-releases">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-evening.svg">
-  <img src="assets/now-day.svg" alt="Now building: CruDoc, the clinic that runs itself. Launching December 2026." width="100%">
+  <img src="assets/now-day.svg" alt="Now building: CruDoc. Launching December 2026. Appointments, WhatsApp reports, UPI billing and reminders, plus an AI receptionist." width="100%">
 </picture>
 </a>
 
